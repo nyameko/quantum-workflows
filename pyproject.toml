@@ -31,7 +31,7 @@ qrmi-ibm = ["qrmi[ibm]>=0.23"]
 sqd = [
   "ffsim>=0.0.84,<0.1",
   "pyscf>=2.14,<3",
-  "qiskit-addon-sqd>=0.13.1,<0.15",
+  "qiskit-addon-sqd>=0.13.1,<0.16",
 ]
 lightning-cpu = ["pennylane>=0.45,<0.47"]
 lightning-gpu = ["pennylane>=0.45,<0.47", "pennylane-lightning-gpu>=0.45,<0.47"]
